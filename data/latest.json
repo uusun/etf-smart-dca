@@ -1,6 +1,6 @@
 {
-  "generated_at_beijing": "2026-12-24 11:34:41",
-  "generated_at_utc": "2026-12-24 03:34:41",
+  "generated_at_beijing": "2026-12-25 10:44:06",
+  "generated_at_utc": "2026-12-25 02:44:06",
   "config": {
     "plan_start_date": "2026-05-20",
     "budget_count_mode": "recommended",
@@ -60,12 +60,12 @@
           "ok": true
         }
       ],
-      "history_last_date": "2026-12-23",
+      "history_last_date": "2026-12-24",
       "latest": {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "symbol": "ndx",
-        "close": 677.26,
-        "pct": 1.2059,
+        "close": 680.84,
+        "pct": 0.5286,
         "outside": 5000.0,
         "inside": 0.0,
         "total_candidate": 5000.0,
@@ -73,51 +73,23 @@
         "base_label": "正常基准",
         "mechanisms": [],
         "windows": {
-          "cum5": 5.9974,
-          "cum10": 3.6056,
-          "cum20": 6.1369,
+          "cum5": 2.0153,
+          "cum10": 7.6256,
+          "cum20": 7.3998,
           "count_le2_5": 0,
           "days5": 5,
           "days10": 10,
           "days20": 20
         },
         "rolling_before": {
-          "5": 17000.0,
-          "10": 44500.0,
+          "5": 19500.0,
+          "10": 41500.0,
           "20": 98500.0
         },
         "theory": "纳指固定5000基准四档；阴跌补丁补火力，大跌簇和滚动预算保弹药。",
         "counted_in_plan": true
       },
       "recent_decisions": [
-        {
-          "date": "2026-09-01",
-          "symbol": "ndx",
-          "close": 707.64,
-          "pct": -1.2724,
-          "outside": 7000.0,
-          "inside": 0.0,
-          "total_candidate": 7000.0,
-          "counted_amount": 7000.0,
-          "base_label": "有效回调",
-          "mechanisms": [],
-          "windows": {
-            "cum5": -0.4333,
-            "cum10": -1.3755,
-            "cum20": -2.2393,
-            "count_le2_5": 0,
-            "days5": 5,
-            "days10": 10,
-            "days20": 20
-          },
-          "rolling_before": {
-            "5": 20000.0,
-            "10": 48000.0,
-            "20": 100000.0
-          },
-          "theory": "纳指固定5000基准四档；阴跌补丁补火力，大跌簇和滚动预算保弹药。",
-          "counted_in_plan": true
-        },
         {
           "date": "2026-09-02",
           "symbol": "ndx",
@@ -2339,18 +2311,46 @@
           },
           "theory": "纳指固定5000基准四档；阴跌补丁补火力，大跌簇和滚动预算保弹药。",
           "counted_in_plan": true
+        },
+        {
+          "date": "2026-12-24",
+          "symbol": "ndx",
+          "close": 680.84,
+          "pct": 0.5286,
+          "outside": 5000.0,
+          "inside": 0.0,
+          "total_candidate": 5000.0,
+          "counted_amount": 5000.0,
+          "base_label": "正常基准",
+          "mechanisms": [],
+          "windows": {
+            "cum5": 2.0153,
+            "cum10": 7.6256,
+            "cum20": 7.3998,
+            "count_le2_5": 0,
+            "days5": 5,
+            "days10": 10,
+            "days20": 20
+          },
+          "rolling_before": {
+            "5": 19500.0,
+            "10": 41500.0,
+            "20": 98500.0
+          },
+          "theory": "纳指固定5000基准四档；阴跌补丁补火力，大跌簇和滚动预算保弹药。",
+          "counted_in_plan": true
         }
       ],
-      "plan_decisions_count": 151,
+      "plan_decisions_count": 152,
       "progress": {
         "start_cost": 285500.0,
         "target_cost": 1330000.0,
-        "planned_counted_since_start": 828500.0,
-        "current_plan_cost": 1114000.0,
-        "remaining": 216000.0,
-        "progress_pct": 83.76,
+        "planned_counted_since_start": 833500.0,
+        "current_plan_cost": 1119000.0,
+        "remaining": 211000.0,
+        "progress_pct": 84.14,
         "avg20_counted": 5175.0,
-        "estimated_trading_days_left": 42
+        "estimated_trading_days_left": 41
       }
     },
     "spx": {
@@ -2363,12 +2363,12 @@
           "ok": true
         }
       ],
-      "history_last_date": "2026-12-23",
+      "history_last_date": "2026-12-24",
       "latest": {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "symbol": "spx",
-        "close": 734.44,
-        "pct": 0.7877,
+        "close": 740.23,
+        "pct": 0.7884,
         "outside": 2000.0,
         "inside": 0.0,
         "total_candidate": 2000.0,
@@ -2376,9 +2376,9 @@
         "base_label": "标普固定场外",
         "mechanisms": [],
         "windows": {
-          "cum5": 5.5003,
-          "cum10": 1.337,
-          "cum20": 2.1786,
+          "cum5": 2.9328,
+          "cum10": 5.221,
+          "cum20": 3.2831,
           "count_le2_5": 0,
           "days5": 5,
           "days10": 10,
@@ -2386,41 +2386,13 @@
         },
         "rolling_before": {
           "5": 8000.0,
-          "10": 32000.0,
+          "10": 24000.0,
           "20": 55000.0
         },
         "theory": "标普三机制轻量化：场外2000固定，压力机制主要管理场内候选金额。",
         "counted_in_plan": true
       },
       "recent_decisions": [
-        {
-          "date": "2026-09-01",
-          "symbol": "spx",
-          "close": 761.78,
-          "pct": -0.687,
-          "outside": 2000.0,
-          "inside": 0.0,
-          "total_candidate": 2000.0,
-          "counted_amount": 2000.0,
-          "base_label": "标普固定场外",
-          "mechanisms": [],
-          "windows": {
-            "cum5": -0.5392,
-            "cum10": -0.7387,
-            "cum20": -1.2381,
-            "count_le2_5": 0,
-            "days5": 5,
-            "days10": 10,
-            "days20": 20
-          },
-          "rolling_before": {
-            "5": 8000.0,
-            "10": 18000.0,
-            "20": 38000.0
-          },
-          "theory": "标普三机制轻量化：场外2000固定，压力机制主要管理场内候选金额。",
-          "counted_in_plan": true
-        },
         {
           "date": "2026-09-02",
           "symbol": "spx",
@@ -4636,16 +4608,44 @@
           },
           "theory": "标普三机制轻量化：场外2000固定，压力机制主要管理场内候选金额。",
           "counted_in_plan": true
+        },
+        {
+          "date": "2026-12-24",
+          "symbol": "spx",
+          "close": 740.23,
+          "pct": 0.7884,
+          "outside": 2000.0,
+          "inside": 0.0,
+          "total_candidate": 2000.0,
+          "counted_amount": 2000.0,
+          "base_label": "标普固定场外",
+          "mechanisms": [],
+          "windows": {
+            "cum5": 2.9328,
+            "cum10": 5.221,
+            "cum20": 3.2831,
+            "count_le2_5": 0,
+            "days5": 5,
+            "days10": 10,
+            "days20": 20
+          },
+          "rolling_before": {
+            "5": 8000.0,
+            "10": 24000.0,
+            "20": 55000.0
+          },
+          "theory": "标普三机制轻量化：场外2000固定，压力机制主要管理场内候选金额。",
+          "counted_in_plan": true
         }
       ],
-      "plan_decisions_count": 151,
+      "plan_decisions_count": 152,
       "progress": {
         "start_cost": 951600.0,
         "target_cost": 1620000.0,
-        "planned_counted_since_start": 384000.0,
-        "current_plan_cost": 1335600.0,
-        "remaining": 284400.0,
-        "progress_pct": 82.44,
+        "planned_counted_since_start": 386000.0,
+        "current_plan_cost": 1337600.0,
+        "remaining": 282400.0,
+        "progress_pct": 82.57,
         "avg20_counted": 2850.0,
         "estimated_trading_days_left": 100
       }
